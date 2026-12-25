@@ -136,10 +136,11 @@ weapons: [
       shots: 2
       shotDelay: 6
     }
+    shootCone: 60
     bullet: {
       type: MissileBulletType
-      speed: 3
-      lifetime: 70.7
+      speed: 5
+      lifetime: 42
       damage: 20
       splashDamage: 40
       splashDamageRadius: 16
